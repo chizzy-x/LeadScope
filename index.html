@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeadScope</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="#">
+                <span class="brand-mark">L</span>
+                <span class="brand-text">LeadScope</span>
+            </a>
+            <nav class="topnav" aria-label="Primary navigation">
+                <a class="nav-link active" href="#">Home</a>
+                <a class="nav-link" href="#">Leads</a>
+                <a class="nav-link" href="#">Contact</a>
+            </nav>
+            <a class="nav-cta" href="#">Donate</a>
+        </header>
+
+        <main class="content">
+            <section class="hero-card">
+                <div class="hero-copy">
+                    <p class="eyebrow">Local discovery</p>
+                    <h1>Search for businesses with a clear and focused workflow.</h1>
+                    <p class="hero-text">
+                        Find what matters quickly, without unnecessary interface clutter.
+                    </p>
+                    <form class="search-form">
+                        <label class="search-field">
+                            <span class="sr-only">Search</span>
+                            <input type="text" placeholder="Search categories or locations" id="searchInput"/>
+                        </label>
+                        <button class="primary-button" type="button" id="searchBtn">Search</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Results</p>
+                        <h2>Recent matches</h2>
+                    </div>
+
+                </div>
+
+                <!-- Cards will be inserted here -->
+                <div class="results-list" id="resultsList">
+                    <h2>Search to see results.</h2>
+                </div>
+
+                <!-- Hidden blueprint -->
+                <template id="resultCardTemplate">
+                    <article class="result-card">
+                        <div class="result-icon"></div>
+
+                        <div class="result-body">
+                            <h3 class="business-name"></h3>
+                            <p class="business-meta"></p>
+                        </div>
+
+                        <button class="ghost-link">Open</button>
+                    </article>
+                </template>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>LeadScope · Business search workspace.</p>
+        </footer>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+
+</html>
