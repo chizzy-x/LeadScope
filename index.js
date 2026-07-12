@@ -16,6 +16,108 @@ const businesses = [
     name: "Blue Ocean Restaurant",
     category: "Restaurant",
     location: "Lekki, Lagos"
+  },
+  {
+    id: 4,
+    name: "Divine Touch Barbing Salon",
+    category: "Barbershop",
+    location: "Ikorodu, Lagos"
+  },
+  {
+    id: 5,
+    name: "Blessed Hands Tailoring",
+    category: "Tailor",
+    location: "Surulere, Lagos"
+  },
+  {
+    id: 6,
+    name: "Tasty Pot Kitchen",
+    category: "Restaurant",
+    location: "Yaba, Lagos"
+  },
+  {
+    id: 7,
+    name: "Glow Beauty Spa",
+    category: "Beauty Spa",
+    location: "Lekki, Lagos"
+  },
+  {
+    id: 8,
+    name: "Classic Auto Repairs",
+    category: "Mechanic",
+    location: "Ikorodu, Lagos"
+  },
+  {
+    id: 9,
+    name: "Fresh Bakes",
+    category: "Bakery",
+    location: "Ikeja, Lagos"
+  },
+  {
+    id: 10,
+    name: "TechFix Gadgets",
+    category: "Phone Repair",
+    location: "Computer Village, Ikeja"
+  },
+  {
+    id: 11,
+    name: "Elegance Fashion Hub",
+    category: "Fashion",
+    location: "Lekki, Lagos"
+  },
+  {
+    id: 12,
+    name: "Mama Chisom Foods",
+    category: "Restaurant",
+    location: "Ikorodu, Lagos"
+  },
+  {
+    id: 13,
+    name: "Royal Cuts",
+    category: "Barbershop",
+    location: "Ajah, Lagos"
+  },
+  {
+    id: 14,
+    name: "Sparkle Laundry",
+    category: "Laundry",
+    location: "Yaba, Lagos"
+  },
+  {
+    id: 15,
+    name: "Bella Hair Studio",
+    category: "Salon",
+    location: "Lekki, Lagos"
+  },
+  {
+    id: 16,
+    name: "Prime Fitness Gym",
+    category: "Gym",
+    location: "Ikeja, Lagos"
+  },
+  {
+    id: 17,
+    name: "Ocean View Hotel",
+    category: "Hotel",
+    location: "Victoria Island, Lagos"
+  },
+  {
+    id: 18,
+    name: "SwiftPrint Solutions",
+    category: "Printing",
+    location: "Yaba, Lagos"
+  },
+  {
+    id: 19,
+    name: "Green Leaf Pharmacy",
+    category: "Pharmacy",
+    location: "Ikorodu, Lagos"
+  },
+  {
+    id: 20,
+    name: "Golden Events Decor",
+    category: "Event Planner",
+    location: "Surulere, Lagos"
   }
 ];
 
